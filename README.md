@@ -9,4 +9,7 @@ Current List of Goals:
 - Catalogue specific religious / spiritual / supernatural beliefs.
 - Catalogue reasons for those beliefs.
     - Philosophical Evidence
-    - Empirical Evidence
+    - Pragmatic Evidence
+    - Experential Evidence
+    - Scientific Evidence
+    - Historical Evidence
