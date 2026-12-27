@@ -1,15 +1,3 @@
-# Critical Religion Analysis
-This repository is my analysis of various religious and spiritual beliefs in hopes of finding ones that are true.
+# Agnostic Religion Analysis
 
-## What are the Goals of this Repository?
-Current List of Goals:
-- Make a website. (Encyclopedic, mix of Wikipedia and SCP.)
-- Make a dataset that can store the below.
-- Catalogue specific religions / traditions / "sets" of religious beliefs. 
-- Catalogue specific religious / spiritual / supernatural beliefs.
-- Catalogue reasons for those beliefs.
-    - Philosophical Evidence
-    - Pragmatic Evidence
-    - Experential Evidence
-    - Scientific Evidence
-    - Historical Evidence
+An Encyclopedia project for presenting my notes on various supernatural claims (primarily religious ones) as well as their evidence.
