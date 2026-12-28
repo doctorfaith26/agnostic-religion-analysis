@@ -1,3 +1,3 @@
 # Critical Religion Analysis
 
-Welcome to the **Critical Religion Analysis** project, an Encyclopedia website designed to present critical research into religious beliefs. This project is designed to function as a study resource for those wishing to learn more about the rationality behind religions and spiritual traditions. The scope of this project technically includes all beliefs in the supernatural, though it primarily focuses on religions. The word "supernatural" (literally "above natural") is defined as all beliefs that contradict monistic naturalism.
+Welcome to the **Critical Religion Analysis** project, an Encyclopedia website designed to present critical research into religious beliefs. This project is designed to function as a study resource for those wishing to learn more about the evidence behind religions and spiritual traditions. 
