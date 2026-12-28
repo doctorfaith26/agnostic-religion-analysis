@@ -1,0 +1,3 @@
+# Main Page
+
+Welcome to the **Critical Religion Analysis** website, an Encyclopedia website designed to present critical research into religious beliefs. This website is designed to function as a study resource for those wishing to learn more about the evidence for religions and spiritual traditions. I try my best to approach each topic impartially and academically (though I admit I am not an academic.)
