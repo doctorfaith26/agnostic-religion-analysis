@@ -1,3 +1,3 @@
-# Agnostic Religion Analysis
+# Critical Religion Analysis
 
-An Encyclopedia project for presenting my notes on various supernatural claims (primarily religious ones) as well as their evidence.
+This is an Encyclopedia project for presenting my research on various religious beliefs as well as the claimed evidence for those beliefs.
