@@ -1,0 +1,1 @@
+# List of Religious, Spiritual, and Supernatural traditions
