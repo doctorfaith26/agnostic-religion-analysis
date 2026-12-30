@@ -1,0 +1,17 @@
+# Traditions to Investigate
+- Abrahamic Religions
+    - Judaism
+    - Christianity
+    - Mormonism
+    - Islam
+- Indian Religions
+    - Sikhism
+    - Hinduism
+    - Jainism
+    - Buddhism
+- East Asian Religions
+    - Ancient Chinese
+    - Daoism
+    - Confucianism
+    - Chinese Folk Religion
+    - Shinto
