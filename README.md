@@ -2,7 +2,7 @@
 
 Welcome to the **Critical Religion Analysis** project. This project is a repository of critical research into evidence for religious beliefs.
 
-The goal of this project is to analyze religions (as well as naturalism) and determine whether they're likely to be true based on the evidence.
+The goal of this project is to analyze religions (as well as some philosophies such as naturalism) and determine whether they're likely to be true based on the evidence.
 
 "Critical" in this case does not mean "to criticize" or "to insult." Critical means "thorough academic investigation."
 
