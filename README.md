@@ -9,13 +9,10 @@ Ideas
     - Canon Development
     - Translation
 - Methodology Comparison
-    - Epistemology / Philosophy 
     - Scriptural Interpretation 
     - Legal Interpretation 
 - Sources of Law Tree
-- Communion Tree
-    - Jewish Groups/Observance
-    - Christian Communions
+- Communions and their Evolution Over Time
 - Succession Lines
     - Apostolic Succession Lines
     - Mormon Priestly Lines
