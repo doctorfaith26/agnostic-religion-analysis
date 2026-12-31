@@ -6,7 +6,7 @@ Ideas
 - Provenance Tree of Sacred Texts
     - Composition
     - Witnesses 
-    - Canons
+    - Canon Development
     - Translation
 - Methodology Comparison
     - Epistemology / Philosophy 
