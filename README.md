@@ -14,8 +14,8 @@ Ideas
     - Legal Interpretation 
 - Sources of Law Tree
 - Communion Tree
+    - Jewish Groups/Observance
     - Christian Communions
 - Succession Lines
-    - Priestly Kohen Lines
     - Apostolic Succession Lines
     - Mormon Priestly Lines

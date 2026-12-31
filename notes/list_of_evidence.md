@@ -30,8 +30,6 @@
 # Mystical Evidence
 
 Jewish Mysticism
-- Merkavah
-- Kabbalah
 - Hasidism
 
 Christian Mysticism
