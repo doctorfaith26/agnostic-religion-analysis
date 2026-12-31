@@ -31,6 +31,7 @@
 
 Jewish Mysticism
 - Hasidism
+- Kabbalah
 
 Christian Mysticism
 - Hesychasm
@@ -46,15 +47,41 @@ Hinduism
 Buddhism
 - Awakening
 
-# Historical Evidence
+# Hidden Miraculous Evidence
+
+Judaism 
+- Survival of the Jewish People
+- Jewish return to Israel
+- Jewish Success in wars
+
+# Miraculous Evidence
 
 Judaism
 - Bible
     - National Revelation
-    - Chain of Tradition
+    - Other Biblical miracles
 - Talmud
-- Golem of Prague
-- Baal Shem Tov
+    - Hanukkah Oil
+    - Burning Vinegar Hanina Ben Dosa
+    - Rabbi Meir's Rescue
+    - The Widowed Father who nursed
+    - Fourty Year Temple Omens
+    - The Oven of Akhnai
+    - Honi HaMe'agel ("Honi the Circle Maker")
+    - Hanina ben Dosa
+    - Shimon Bar Yochai
+    - Other Talmud miracle stories
+- Miscellany
+    - Golem Stories
+        - Golem of Chelm
+        - Golem of Prague
+    - Rashi Miracles
+    - Isaac Luria
+- Baal Shem Lore (Pre-Baal Shem Tov Miracle workers)
+    - List on This page https://en.wikipedia.org/wiki/Baal_Shem?wprov=sfti1#Recorded_Baalei_Shem
+- Baal Mofet (Miracle Worker) Lore
+    - Baal Shem Tov
+    - Others 
 
 Christianity
 - Bible
