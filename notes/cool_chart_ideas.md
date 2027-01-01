@@ -11,6 +11,9 @@ A chart that shows textual history over time.
 
 It could be cool if you could input a specific verse from the Bible (for example) and see its history and where it came from.
 
+### Methodology Comparison
+Based on philosophy, theology, law, and ethics
+
 ### Mutual Recognition Diagram
 Termed in Christianity as "communions".
 
@@ -20,11 +23,9 @@ Examples
 - Mutual Recognition of Conversion in Judaism
 
 ### Rules for Salvation Chart
-
-How to go to Heaven in every religion at once.
+How to go to heaven in every religion at once.
 
 ### Ordination Family Tree
-
 A tree chart that shows how ordination is tracked over time.
 
 Examples
