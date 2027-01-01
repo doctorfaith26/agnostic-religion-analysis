@@ -17,7 +17,7 @@ Based on philosophy, theology, law, and ethics
 ### Mutual Recognition Diagram
 Termed in Christianity as "communions".
 
-A venn-diagram that shows how communions / mutually recognized religious groups. You can also use a time slider that shows how they evolved over time.
+A venn-diagram that shows communions / mutually recognized religious groups. You can also use a time slider that shows how they evolved over time.
 
 Examples
 - Mutual Recognition of Conversion in Judaism
