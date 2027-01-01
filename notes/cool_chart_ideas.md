@@ -1,32 +1,32 @@
 # Ideas for Cool Charts
 
-## Religious Scripture Provenance Tree 
+### Textual History Chart
 
-A tree chart that shows textual development.
+A chart that shows textual history over time.
 - Composition Over Time
 - Witnesses and Recensions
 - Text Types  
 - Canon Development
 - Translations
 
-Some texts to do this with include
-- The Bible
-- The Mishnah/Talmud
-- The Quran
-- Hadiths
-- Guru Granth Sahib
-- Vedas
-- Hindu Epics
-- Canonical Buddhist Scriptures
-- Canonical Chinese Texts
+It could be cool if you could input a specific verse from the Bible (for example) and see its history and where it came from.
 
-## Communions / Mutual Recognition Graph
+### Mutual Recognition Diagram
+Termed in Christianity as "communions".
 
-A venn-diagram with a slider that shows how communions / mutually recognized religious groups evolved over time.
+A venn-diagram that shows how communions / mutually recognized religious groups. You can also use a time slider that shows how they evolved over time.
 
-## Succession Lines Family Tree
+Examples
+- Mutual Recognition of Conversion in Judaism
+
+### Rules for Salvation Chart
+
+How to go to Heaven in every religion at once.
+
+### Ordination Family Tree
 
 A tree chart that shows how ordination is tracked over time.
 
+Examples
 - Apostolic Succession
 - Mormon Priestly Lines
