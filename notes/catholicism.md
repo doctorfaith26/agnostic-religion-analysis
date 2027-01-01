@@ -8,7 +8,6 @@
 ## Coincidental Evidence
 
 ## Miraculous Evidence
-- Bible
 - Our Lady of Lourdes
 - Our Lady of Guadalupe
 - Our Lady of Zeitoun
